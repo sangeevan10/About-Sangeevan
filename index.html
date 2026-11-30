@@ -2,9 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#15111d">
-  <meta name="color-scheme" content="light dark">
   <meta name="description" content="Sangeevan's personal portfolio website.">
   <title>Sangeevan | Personal Portfolio</title>
   <link rel="icon" type="image/png" href="logo.png">
@@ -16,99 +15,45 @@
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Sangeevan home"><span class="brand-mark">S</span><span>Sangeevan<span class="brand-dot">.</span></span></a>
+      <a class="brand" href="#home"><span class="brand-mark">S</span><span>Sangeevan<span class="brand-dot">.</span></span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       <nav id="nav" class="nav-links" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#focus">Interests</a>
-        <a href="#work">Portfolio</a>
-        <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+        <a href="#about">About</a><a href="#focus">Interests</a><a href="#work">Portfolio</a><a class="nav-contact" href="#contact">Contact ↗</a>
       </nav>
+      <div class="theme-control">
+        <label for="themeSelect">Theme</label>
+        <select id="themeSelect" aria-label="Choose website theme">
+          <option value="dark">Dark</option><option value="light">Light</option><option value="purple">Purple</option><option value="system">System</option>
+        </select>
+      </div>
     </div>
   </header>
-
   <main>
     <section class="hero container" id="home">
       <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL PORTFOLIO</p>
+        <p class="eyebrow">— PERSONAL PORTFOLIO</p>
         <h1>Hello, I'm<br><span class="accent">Sangeevan.</span></h1>
         <p class="hero-text">I'm a student who enjoys learning new things, exploring technology, and developing new skills. This is where I share my interests, projects, and learning journey.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my portfolio <span>↗</span></a>
-          <a class="button button-secondary" href="#about">About me</a>
-        </div>
-        <div class="hero-note"><span class="note-dot"></span> Learning something new every day</div>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my portfolio ↗</a><a class="button button-secondary" href="#about">About me</a></div>
+        <div class="hero-note">● Learning something new every day</div>
       </div>
-      <div class="hero-card" aria-label="Purple abstract portfolio illustration">
-        <div class="hero-card-top"><span>MY SPACE</span><span class="mini-mark">✳</span></div>
-        <div class="abstract-shape shape-one"></div>
-        <div class="abstract-shape shape-two"></div>
-        <div class="abstract-circle"></div>
-        <div class="hero-card-bottom"><span>Curiosity</span><span>Creativity</span><span>Growth</span></div>
-      </div>
-      <a class="scroll-link" href="#about"><span class="scroll-icon">↓</span> SCROLL TO EXPLORE</a>
+      <div class="hero-card"><div class="hero-card-top">MY SPACE <span>✳</span></div><div class="abstract-shape"></div><div class="abstract-circle"></div><div class="hero-card-bottom"><span>Curiosity</span><span>Creativity</span><span>Growth</span></div></div>
+      <a class="scroll-link" href="#about">↓ &nbsp; SCROLL TO EXPLORE</a>
     </section>
-
     <section class="section container" id="about">
-      <div class="section-kicker">01 <span></span> ABOUT</div>
-      <div class="section-heading">
-        <h2>A little about<br><span class="accent">who I am.</span></h2>
-        <p>I believe every new skill begins with curiosity. As a student, I'm building my knowledge step by step and exploring technology, creative ideas, and new skills.</p>
-      </div>
-      <div class="about-panel">
-        <div class="about-icon">✦</div>
-        <div>
-          <h3>Always learning. Always growing.</h3>
-          <p>I'm building my knowledge step by step and exploring the things that inspire me. I'll share projects and discoveries here as I continue learning.</p>
-        </div>
-        <span class="panel-index">S / 01</span>
-      </div>
+      <div class="section-kicker">01　/　ABOUT</div>
+      <div class="section-heading"><h2>A little about<br><span class="accent">who I am.</span></h2><p>I believe every new skill begins with curiosity. As a student, I'm building my knowledge step by step and exploring technology, creative ideas, and new skills.</p></div>
+      <div class="about-panel"><div class="about-icon">✦</div><div><h3>Always learning. Always growing.</h3><p>I'm building my knowledge step by step and exploring the things that inspire me. I'll share projects and discoveries here as I continue learning.</p></div></div>
     </section>
-
-    <section class="section section-tinted" id="focus">
-      <div class="container">
-        <div class="section-kicker">02 <span></span> INTERESTS</div>
-        <div class="section-heading">
-          <h2>What I'm<br><span class="accent">exploring.</span></h2>
-          <p>These are sample categories to help organise the portfolio. They can be changed to match my actual skills and interests.</p>
-        </div>
-        <div class="interest-grid">
-          <article class="interest-card"><span class="interest-number">01</span><span class="interest-symbol">⌘</span><h3>Technology</h3><p>Learning digital tools and discovering how things work.</p></article>
-          <article class="interest-card"><span class="interest-number">02</span><span class="interest-symbol">✳</span><h3>Creative Ideas</h3><p>Exploring new concepts and finding inspiration.</p></article>
-          <article class="interest-card"><span class="interest-number">03</span><span class="interest-symbol">↗</span><h3>Personal Growth</h3><p>Building knowledge and improving one step at a time.</p></article>
-        </div>
-      </div>
+    <section class="section section-tinted" id="focus"><div class="container">
+      <div class="section-kicker">02　/　INTERESTS</div><div class="section-heading"><h2>What I'm<br><span class="accent">exploring.</span></h2><p>These are sample categories to help organise the portfolio. They can be changed to match my actual skills and interests.</p></div>
+      <div class="interest-grid"><article class="interest-card"><span>01</span><h3>Technology</h3><p>Learning digital tools and discovering how things work.</p></article><article class="interest-card"><span>02</span><h3>Creative Ideas</h3><p>Exploring new concepts and finding inspiration.</p></article><article class="interest-card"><span>03</span><h3>Personal Growth</h3><p>Building knowledge and improving one step at a time.</p></article></div>
+    </div></section>
+    <section class="section container" id="work"><div class="section-kicker">03　/　PORTFOLIO</div><div class="section-heading"><h2>A selection of<br><span class="accent">my work.</span></h2><p>This section is ready for school projects, designs, presentations, or other work.</p></div>
+      <div class="work-grid"><article class="work-card"><div class="work-art art-one">01</div><div class="work-copy"><small>PROJECT</small><h3>Creative Project</h3><p>Add a short description of a project or assignment here.</p></div></article><article class="work-card"><div class="work-art art-two">02</div><div class="work-copy"><small>PROJECT</small><h3>Digital Work</h3><p>Showcase a digital design, presentation, or experiment.</p></div></article><article class="work-card"><div class="work-art art-three">03</div><div class="work-copy"><small>PROJECT</small><h3>Learning Journey</h3><p>Share a goal, achievement, or work in progress.</p></div></article></div>
     </section>
-
-    <section class="section container" id="work">
-      <div class="section-kicker">03 <span></span> PORTFOLIO</div>
-      <div class="section-heading">
-        <h2>A selection of<br><span class="accent">my work.</span></h2>
-        <p>This section is ready for school projects, designs, presentations, or other work. The cards below are placeholders until real projects are added.</p>
-      </div>
-      <div class="work-grid">
-        <article class="work-card"><div class="work-art art-purple"><span>01</span><div class="art-circle"></div><div class="art-square"></div></div><div class="work-copy"><p class="work-type">PROJECT PLACEHOLDER</p><h3>Creative Project</h3><p>Add a short description of a project or assignment here.</p></div></article>
-        <article class="work-card"><div class="work-art art-lilac"><span>02</span><div class="art-window"><i></i><i></i><i></i><b></b></div></div><div class="work-copy"><p class="work-type">PROJECT PLACEHOLDER</p><h3>Digital Work</h3><p>Showcase a digital design, presentation, or experiment.</p></div></article>
-        <article class="work-card"><div class="work-art art-dark"><span>03</span><div class="art-orbit"></div><div class="art-star">✦</div></div><div class="work-copy"><p class="work-type">PROJECT PLACEHOLDER</p><h3>Learning Journey</h3><p>Share a goal, achievement, or work in progress.</p></div></article>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <div class="section-kicker light-kicker">04 <span></span> CONTACT</div>
-        <div class="contact-layout">
-          <div><h2>Let's keep<br><span>in touch.</span></h2><p>Want to connect or share an idea? You can reach me through email or Instagram.</p></div>
-          <div class="contact-actions">
-            <a class="contact-link" href="mailto:sangeevan.Official@gmail.com"><span class="contact-icon">✉</span><span><small>EMAIL</small>sangeevan.Official@gmail.com</span><b>↗</b></a>
-            <a class="contact-link" href="https://www.instagram.com/sangeevan_10_/" target="_blank" rel="noopener noreferrer"><span class="contact-icon">◎</span><span><small>INSTAGRAM</small>@Sangeevan_10_</span><b>↗</b></a>
-            <a class="contact-link" href="https://github.com/Sangeevan10" target="_blank" rel="noopener noreferrer"><span class="contact-icon">⌘</span><span><small>GITHUB</small>Sangeevan10</span><b>↗</b></a>
-      </div>
-    </section>
+    <section class="contact-section" id="contact"><div class="container"><div class="section-kicker">04　/　CONTACT</div><div class="contact-layout"><div><h2>Let's keep<br><span>in touch.</span></h2><p>Want to connect or share an idea? You can reach me through email or Instagram.</p></div><div class="contact-actions"><a href="mailto:sangeevan.Official@gmail.com">✉　 EMAIL　 sangeevan.Official@gmail.com ↗</a><a href="https://www.instagram.com/sangeevan_10_/" target="_blank" rel="noopener noreferrer">◎　 INSTAGRAM　 @Sangeevan_10_ ↗</a><a href="https://github.com/Sangeevan10" target="_blank" rel="noopener noreferrer">⌘　 GITHUB　 Sangeevan10 ↗</a></div></div></div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>Sangeevan<span class="brand-dot">.</span></span></a><span>Personal portfolio · <span id="year"></span></span><a class="back-top" href="#home">Back to top ↑</a></div>
-  </footer>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">S</span>Sangeevan.</a><span>Personal portfolio · <span id="year"></span></span><a href="#home">Back to top ↑</a></div></footer>
   <script src="script.js"></script>
-</body>
-</html>
+</body></html>
